@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+  color: #e36262;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+h1 {
+  background-color: gainsboro;
+  width: fit-content;
+  font-size: 100px;
+  padding: 10px 40px;
+  margin: 10px 20px 20px 90px;
+  border-radius: 5px;
+}
+
+button {
+  margin: 30px;
+  padding: 20px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: large;
+  background-color: lightgreen;
+  border-radius: 10px;
+  border: none;
+}
